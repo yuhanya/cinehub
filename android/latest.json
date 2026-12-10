@@ -1,15 +1,11 @@
 {
   "channel": "android",
-  "version": "1.1.2",
+  "version": "1.1.2a",
   "date": "2026-12-07",
   "notes": [
-    "修复历史记录进度与集数显示",
-    "播放器手势、横竖屏与全屏布局",
-    "自由解析源与聚合榜单全分类",
-    "检查更新与更新公告",
-    "增加自动更新"
+    "修复了一些UI问题"
   ],
-  "announce": "历史记录进度修复，播放器增加手势和横竖屏，补齐榜单全分类，接通在线更新。",
+  "announce": "修复了一些UI问题",
   "force": false,
   "url": "https://github.com/yuhanya/cinehub/releases/download/v1.1.0/CineHub-1.1.0.apk",
   "urls": [],
