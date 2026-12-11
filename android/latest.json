@@ -8,9 +8,9 @@
   ],
   "announce": "增加下载、投屏、账号系统等功能，修复了一些bug",
   "force": false,
-  "url": "https://github.com/yuhanya/cinehub/releases/download/v1.1.0/CineHub-1.1.0.apk",
+  "url": "https://github.com/yuhanya/cinehub/releases/download/v1.1.3/CineHub-1.1.3.apk",
   "urls": [],
   "size": 494348,
-  "sha256": "545f63b9be6fd445616509ae43f0f620918d667913c2ce5f6f886f6827304af1",
+  "sha256": "be41fc65045324c14785f7e465fd9a16194ca08317a6d4d2cafe218e5d799602",
   "homepage": "https://github.com/yuhanya/cinehub/releases"
 }
